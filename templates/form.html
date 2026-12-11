@@ -1,0 +1,8 @@
+<form action="{{ url_for("index")}}" method="post" enctype="multipart/form-data">
+<label for="upperText">Upper Text:</label>
+<input type="text" id="upperText" name="utext" placeholder="LARGE">
+<label for="lowerText">Lower Text:</label>
+<input type="text" id="lowerText" name="ltext" placeholder="small">
+<label for="fileUpload">Image:</label>
+<input type="file" id="fileUpload" name="fileUpload">
+<button type="submit">Generate</button>
